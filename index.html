@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Õppemäng</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <button id="helpBtn" class="help-btn">?</button>
+        <div id="helpPanel" class="help-panel">
+            <button id="panelClose" class="panel-close">X</button>
+            <p>
+            Selles mängus kontrollid sa ennast ise.
+            <br></br>
+            Kaartide peal on kirjas erinevad küsimused keemia teemade kohta.
+            <br></br>
+            Vajutades kaardi peale saad näha õiget vastust.
+            <br></br>
+            Kui sa teadsid peast õiget vastust, siis vajuta <strong>Õigesti</strong> peale, 
+            kui sa, aga ei teadnud õiget vastust, siis vajutades <strong>Valesti</strong> peale, jääb sama küsimus alles nii kauaks kuni vastad õigesti.
+            <br></br>
+            Vajuta risti peale, et lahkuda menüüst.
+            </p>
+        </div>
+        <div class="card-cointainer">
+            <div class="card" id="card">
+                <div class="front" id="front"></div>
+                <div class="back" id="back"></div>
+            </div>
+        </div>
+            <button id="incorrectBtn">Valesti</button>
+            <button id="correctBtn">Õigesti</button>
+          
+            <script src="script.js"></script>
+    </body>
+</html>
